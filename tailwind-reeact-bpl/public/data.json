@@ -1,0 +1,102 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 95,
+    "batingStyle": "Right-hand bat",
+    "Bowling style": "Right-arm medium",
+    "price": 2000000,
+    "playerImage": "https://example.com/virat-kohli.jpg"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 92,
+    "batingStyle": "Right-hand bat",
+    "Bowling style": "Right-arm off break",
+    "price": 1800000,
+    "playerImage": "https://example.com/babar-azam.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 94,
+    "batingStyle": "Left-hand bat",
+    "Bowling style": "Slow left-arm orthodox",
+    "price": 1900000,
+    "playerImage": "https://example.com/shakib.jpg"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 96,
+    "batingStyle": "Right-hand bat",
+    "Bowling style": "Right-arm fast",
+    "price": 1700000,
+    "playerImage": "https://example.com/bumrah.jpg"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerType": "Wicket-Keeper",
+    "rating": 93,
+    "batingStyle": "Right-hand bat",
+    "Bowling style": "Right-arm medium",
+    "price": 1600000,
+    "playerImage": "https://example.com/jos-buttler.jpg"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 91,
+    "batingStyle": "Right-hand bat",
+    "Bowling style": "Right-arm off break",
+    "price": 1500000,
+    "playerImage": "https://example.com/kane-williamson.jpg"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 94,
+    "batingStyle": "Right-hand bat",
+    "Bowling style": "Right-arm leg break",
+    "price": 1750000,
+    "playerImage": "https://example.com/rashid-khan.jpg"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-Rounder",
+    "rating": 93,
+    "batingStyle": "Left-hand bat",
+    "Bowling style": "Right-arm fast-medium",
+    "price": 1850000,
+    "playerImage": "https://example.com/ben-stokes.jpg"
+  },
+  {
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 90,
+    "batingStyle": "Left-hand bat",
+    "Bowling style": "Right-arm leg break",
+    "price": 1450000,
+    "playerImage": "https://example.com/david-warner.jpg"
+  },
+  {
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 91,
+    "batingStyle": "Left-hand bat",
+    "Bowling style": "Left-arm fast-medium",
+    "price": 1550000,
+    "playerImage": "https://example.com/mustafizur.jpg"
+  }
+]

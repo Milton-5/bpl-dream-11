@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ./tailwind-reeact-bpl run dev"
+  }
+}
