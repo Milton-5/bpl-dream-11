@@ -1,6 +1,6 @@
 const Banner = () => {
   return (
-    <div className="min-h-[60vh] bg-linear-to-r from-purple-500 to-pink-500 flex flex-col items-center justify-center text-center px-4">
+    <div className="min-h-[60vh] bg-linear-to-r from-purple-500 to-pink-500 flex flex-col items-center justify-center text-center px-4 container mx-auto">
       <h1 className="text-5xl font-bold text-white">
         Build Your Dream Cricket Team
       </h1>

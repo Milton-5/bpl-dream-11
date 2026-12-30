@@ -14,6 +14,7 @@ const fetchPlayer = async () => {
 
 function App() {
   const playersPromise = fetchPlayer();
+ 
   return ( 
   <>
   <Navbar/>

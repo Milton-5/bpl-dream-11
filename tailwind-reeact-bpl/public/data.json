@@ -5,7 +5,7 @@
     "playerType": "Batsman",
     "rating": 95,
     "batingStyle": "Right-hand bat",
-    "Bowling style": "Right-arm medium",
+    "bowlingStyle": "Right-arm medium",
     "price": 2000000,
     "playerImage": "https://example.com/virat-kohli.jpg"
   },
@@ -15,7 +15,7 @@
     "playerType": "Batsman",
     "rating": 92,
     "batingStyle": "Right-hand bat",
-    "Bowling style": "Right-arm off break",
+    "bowlingStyle": "Right-arm off break",
     "price": 1800000,
     "playerImage": "https://example.com/babar-azam.jpg"
   },
@@ -25,7 +25,7 @@
     "playerType": "All-Rounder",
     "rating": 94,
     "batingStyle": "Left-hand bat",
-    "Bowling style": "Slow left-arm orthodox",
+    "bowlingStyle": "Slow left-arm orthodox",
     "price": 1900000,
     "playerImage": "https://example.com/shakib.jpg"
   },
@@ -35,7 +35,7 @@
     "playerType": "Bowler",
     "rating": 96,
     "batingStyle": "Right-hand bat",
-    "Bowling style": "Right-arm fast",
+    "bowlingStyle": "Right-arm fast",
     "price": 1700000,
     "playerImage": "https://example.com/bumrah.jpg"
   },
@@ -45,7 +45,7 @@
     "playerType": "Wicket-Keeper",
     "rating": 93,
     "batingStyle": "Right-hand bat",
-    "Bowling style": "Right-arm medium",
+    "bowlingStyle": "Right-arm medium",
     "price": 1600000,
     "playerImage": "https://example.com/jos-buttler.jpg"
   },
@@ -55,7 +55,7 @@
     "playerType": "Batsman",
     "rating": 91,
     "batingStyle": "Right-hand bat",
-    "Bowling style": "Right-arm off break",
+    "bowlingStyle": "Right-arm off break",
     "price": 1500000,
     "playerImage": "https://example.com/kane-williamson.jpg"
   },
@@ -65,7 +65,7 @@
     "playerType": "Bowler",
     "rating": 94,
     "batingStyle": "Right-hand bat",
-    "Bowling style": "Right-arm leg break",
+    "bowlingStyle": "Right-arm leg break",
     "price": 1750000,
     "playerImage": "https://example.com/rashid-khan.jpg"
   },
@@ -75,7 +75,7 @@
     "playerType": "All-Rounder",
     "rating": 93,
     "batingStyle": "Left-hand bat",
-    "Bowling style": "Right-arm fast-medium",
+    "bowlingStyle": "Right-arm fast-medium",
     "price": 1850000,
     "playerImage": "https://example.com/ben-stokes.jpg"
   },
@@ -85,7 +85,7 @@
     "playerType": "Batsman",
     "rating": 90,
     "batingStyle": "Left-hand bat",
-    "Bowling style": "Right-arm leg break",
+    "bowlingStyle": "Right-arm leg break",
     "price": 1450000,
     "playerImage": "https://example.com/david-warner.jpg"
   },
@@ -95,7 +95,7 @@
     "playerType": "Bowler",
     "rating": 91,
     "batingStyle": "Left-hand bat",
-    "Bowling style": "Left-arm fast-medium",
+    "bowlingStyle": "Left-arm fast-medium",
     "price": 1550000,
     "playerImage": "https://example.com/mustafizur.jpg"
   }

@@ -1,9 +1,11 @@
 import { use } from 'react'
+import AvailablePlayers from '../../components/AvailablePlayers/AvailablePlayers.jsx'
 const Players = ({ playersPromise }) => {
-  const data = use(playersPromise)
+  const players = use(playersPromise)
   return (
-    <div>
-      Players: {data.length}
+    <div className='container mx-auto'>
+      Players: {players.length}
+      <AvailablePlayers Players={players} />
     </div>
   );
 };
